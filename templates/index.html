@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SMITH MATRIX</title> 
+    <title>VLSI Fault Detection</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f4f6f8;
+            text-align: center;
+            margin-top: 50px;
+        }
+        input {
+            padding: 8px;
+            margin: 5px;
+            width: 200px;
+        }
+        button {
+            padding: 10px 20px;
+            margin-top: 10px;
+        }
+        h2 {
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <H1>
+        SMITH MATRIX
+    </H1>
+
+<h2>VLSI Fault Detection System</h2>
+
+<form method="POST">
+    <input type="text" name="voltage" placeholder="Voltage (V)" required><br>
+    <input type="text" name="temperature" placeholder="Temperature (°C)" required><br>
+    <input type="text" name="delay" placeholder="Delay (ns)" required><br>
+    <button type="submit">Check Fault</button>
+</form>
+
+<h3>{{ result }}</h3>
+
+</body>
+</html>
